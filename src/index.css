@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-bg: #FFFFFF;
+    --color-bg-secondary: #F4F7FC;
+    --color-accent: #0E59F2;
+    --color-highlight: #FF6B00;
+    --color-text: #0B1B3D;
+    --color-text-muted: #64748B;
+    --color-border: #E2E8F0;
+    
+    --font-display: 'Plus Jakarta Sans', sans-serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+    
+    --radius-card: 16px;
+    --radius-btn: 9999px;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-body text-text-muted bg-bg;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display text-text font-bold leading-tight;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-6 py-3 bg-accent text-white font-semibold rounded-btn transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5;
+  }
+  
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-6 py-3 bg-white text-text border border-border font-semibold rounded-btn transition-all duration-300 hover:bg-bg-secondary hover:shadow-md hover:-translate-y-0.5;
+  }
+
+  .section-padding {
+    @apply py-16 md:py-24 lg:py-32;
+  }
+
+  .container-padding {
+    @apply px-5 md:px-10 max-w-[1200px] mx-auto;
+  }
+
+  .card-hover {
+    @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-strong;
+  }
+}
